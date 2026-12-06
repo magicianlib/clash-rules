@@ -1,0 +1,18 @@
+payload:
+  # 同花顺
+  - PROCESS-NAME,lumi,DIRECT
+  - PROCESS-NAME,lumi.exe,DIRECT
+  - PROCESS-NAME,hxperformance,DIRECT
+  - PROCESS-NAME,hxperformance.exe,DIRECT
+  - PROCESS-NAME,happExe,DIRECT
+  - PROCESS-NAME,happExe.exe,DIRECT
+  - PROCESS-NAME,hxdaemonprocess,DIRECT
+  - PROCESS-NAME,hxdaemonprocess.exe,DIRECT
+
+  # 腾讯
+  - PROCESS-NAME,Weixin,DIRECT
+  - PROCESS-NAME,Weixin.exe,DIRECT
+  - PROCESS-NAME,WeChatAppEx,DIRECT
+  - PROCESS-NAME,WeChatAppEx.exe,DIRECT
+  - PROCESS-NAME,QQ,DIRECT
+  - PROCESS-NAME,QQ.exe,DIRECT
